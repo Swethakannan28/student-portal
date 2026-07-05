@@ -1,0 +1,174 @@
+body{
+    background:#F8FAFC;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.sidebar{
+
+    background:#fff;
+
+    min-height:100vh;
+
+    border-radius:0px 20px 20px 0px;
+
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+
+    padding:20px;
+}
+
+.logo{
+
+    width:90px;
+
+    height:90px;
+
+    object-fit:contain;
+}
+
+.profile{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    margin-left:15px;
+}
+
+.nav-link{
+
+    color:#444;
+
+    padding:12px 20px;
+
+    margin-bottom:10px;
+
+    border-radius:10px;
+
+    transition:.3s;
+}
+
+.nav-link:hover{
+
+    background:#dbeafe;
+
+    color:#0d6efd;
+}
+
+.nav-link.active{
+
+    background:#0d6efd;
+
+    color:white;
+}
+
+.card{
+
+    border:none;
+
+    border-radius:20px;
+
+    min-height:220px;
+}
+
+.btn{
+
+    border-radius:30px;
+}
+
+#shedule .card{
+    min-height:500px;
+}
+
+.class-card{
+    background:#F8FAFC;
+    border:1px solid #E5E7EB;
+    border-radius:12px;
+    padding:12px 15px;
+    transition:.3s;
+}
+
+.class-card:hover{
+    background:#DBEAFE;
+    transform:translateY(-2px);
+}
+
+.class-card h6{
+    margin:0;
+    font-weight:600;
+}
+
+.class-card small{
+    color:gray;
+}
+
+.class-pending{
+    background:#ffff8a;
+    border:1px solid #E5E7EB;
+    border-radius:12px;
+    padding:2px 10px;
+    transition:.3s;
+}
+.class-pending:hover{
+    background:#f7ff13;
+    transform:translateY(-2px);
+}
+.class-completed{
+    background:#7cff8d;
+    border:1px solid #E5E7EB;
+    border-radius:12px;
+    padding:2px 10px;
+    transition:.3s;
+}
+.class-completed:hover{
+    background:#DBEAFE;
+    transform:translateY(-2px);
+}
+.class-planner{
+background:#ffff8a;
+    border:1px solid #E5E7EB;
+    border-radius:12px;
+    padding:2px 10px;
+    transition:.3s;
+}
+.class-planner:hover{
+    background:#f7ff13;
+    transform:translateY(-2px);
+}
+.class-planning{
+background:#7cff8d;
+    border:1px solid #E5E7EB;
+    border-radius:12px;
+    padding:2px 10px;
+    transition:.3s;
+}
+.class-planning:hover{
+    background:#DBEAFE;
+    transform:translateY(-2px);
+}
+
+@media(max-width:768px){
+
+.sidebar{
+
+    min-height:auto;
+
+    border-radius:0;
+
+}
+
+.profile{
+
+    display:none;
+}
+
+}
+
+
+    #shedule .card{
+        min-height:500px;
+    }
+
